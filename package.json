@@ -95,8 +95,8 @@
     "mocha": "12.0.3",
     "nodemon": "3.1.14",
     "prettier": "3.10.1",
-    "stylelint": "17.16.0",
-    "stylelint-config-standard-scss": "17.0.0",
+    "stylelint": "18.1.0",
+    "stylelint-config-standard-scss": "18.0.0",
     "ts-node": "10.9.2",
     "typescript-eslint": "8.73.0"
   },
