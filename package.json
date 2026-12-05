@@ -73,6 +73,7 @@
     "picocolors": "^1.1.1",
     "postcss": "^8.5.34",
     "postcss-loader": "^8.2.2",
+    "public-ip": "^8.0.0",
     "pug": "^3.0.4",
     "ring-client-api": "14.3.0",
     "sass": "^1.108.2",
